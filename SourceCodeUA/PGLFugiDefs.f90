@@ -61,6 +61,10 @@
 		iErr=iErrPRL*10
 		if(mtyp  ==  -1)iErr=iErr+1    ! if called with mt = 1/-1 and phase is not found
 		if(mtyp  ==   3)iErr=iErr+mTyp ! if called with mt = 1/-1 and phase is not found
+	elseif(iEosOpt.eq.22)then
+		!call FuNRTLPA( tKelvin,pMPa,xFrac,nComps,LIQ,FUGC,rhoMol_cc,zFactor,aRes,uRes,iErr )
+		pause 'PGLFugiDefs: NRTLPA is under development. Please check back next month.'
+		iErr=11
 	else
 	  if(LOUD)pause 'Error in Fugi: unexpected iEosOpt'
 	  iErr=10
@@ -132,7 +136,7 @@
 	USE ESDParms ! for SetParPureEsd and QueryParPureEsd
 	!USE comflash, only:ncomax ! PrLorraine's module for many constants. ncomax needed to dimension properly
 	IMPLICIT DoublePrecision( A-H,O-Z )
-	DoublePrecision xFrac(*),FUGC(*)
+	DoublePrecision xFrac(NMX),FUGC(NMX)
     Integer ierFugi(12)
 	CALL       FugiTP( tKelvin,pMPa,xFrac,nComps,LIQ,rhoMol_cc,zFactor,aRes,FUGC,uRes,iErrF )
 	ierFugi(1)=iErrF

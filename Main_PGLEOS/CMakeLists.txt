@@ -6,20 +6,21 @@
 
 set(SRC_UA
     ../SourceCodeUA/0ModuleUAData.f90
-    ../SourceCodeUA/Wertheim23a.f90
-    ../SourceCodeUA/FuEsd23a.f90
-    ../SourceCodeUA/FuSpeadmd23a.f90
+    ../SourceCodeUA/FuEsd26b.f90
+    ../SourceCodeUA/OLSmod.f90
     ../SourceCodeUA/FuFloryWert2a.f90
-    ../SourceCodeUA/FugiLSG-MEM2.f90
-    ../SourceCodeUA/FugiNRTL.f90
-    ../SourceCodeUA/FugiPr2a.f90
-    ../SourceCodeUA/PGLFugiDefs.f90
     ../SourceCodeUA/FugiPrTc.f90
     ../SourceCodeUA/fugiPRtcWS.f90
     ../SourceCodeUA/fugiPRWS1a.for
+    ../SourceCodeUA/FugiLSG-MEM2.f90
+    ../SourceCodeUA/FugiNRTL.f90
+    ../SourceCodeUA/FugiPr2a.f90
+    ../SourceCodeUA/FuSpeadmd23a.f90
+    ../SourceCodeUA/PGLFugiDefs.f90
     ../SourceCodeUA/MEM2.f90
     ../SourceCodeUA/UaDataTools.f90
     ../SourceCodeUA/UaEosTools.f90
+    ../SourceCodeUA/Wertheim23a.f90
 )
 
 set(SRC_2A
@@ -28,7 +29,7 @@ set(SRC_2A
 )
 
 set(SRC_FS
-    ../FlashSubs/CR2e.f90
+    ../FlashSubs/CR2g.f90
     ../FlashSubs/Flashsubs1b.f90
 )
 
